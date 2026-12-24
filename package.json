@@ -51,7 +51,7 @@
   },
   "dependencies": {
     "@oxlint/plugins": "^1.76.0",
-    "ramda": "^0.32.0"
+    "ramda": "^0.33.0"
   },
   "devDependencies": {
     "@arethetypeswrong/core": "^0.18.2",
