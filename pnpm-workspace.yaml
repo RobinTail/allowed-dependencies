@@ -3,7 +3,8 @@ packages:
 
 autoInstallPeers: false
 minimumReleaseAge: 4320
-dedupePeers: true
+lockfile:
+  format: v13
 publicHoistPattern:
   - "@typescript-eslint/parser"
   - "@typescript-eslint/utils"
