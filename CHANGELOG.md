@@ -2,6 +2,10 @@
 
 ## Version 3
 
+### v3.1.1
+
+- Dependencies upgrade, no functional changes.
+
 ### v3.1.0
 
 - Supporting OxLint `^1.76.0`:
